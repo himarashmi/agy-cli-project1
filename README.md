@@ -75,7 +75,18 @@ Launch the Flask development server:
 ```bash
 python app.py
 ```
-Open **[http://127.0.0.1:5000](http://127.0.0.1:5000)** in your browser to view the application.
+By default, the server runs on port `5000` (http://127.0.0.1:5000). You can configure a custom port by setting the `PORT` environment variable:
+
+**On Windows (PowerShell):**
+```powershell
+$env:PORT="8080"
+python app.py
+```
+
+**On macOS/Linux:**
+```bash
+PORT=8080 python app.py
+```
 
 ---
 
